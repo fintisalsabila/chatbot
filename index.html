@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 Chatbot AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <span class="bot-icon">🤖</span>
+                <div class="header-text">
+                    <h2>AI Assistant</h2>
+                    <p id="status">🟢 Online</p>
+                </div>
+            </div>
+            <button id="clearChat" class="clear-btn" title="Hapus percakapan">🗑️</button>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                <div class="message-content">
+                    <span class="avatar">🤖</span>
+                    <div class="message-bubble">
+                        <p>Halo! Saya adalah asisten AI. Silakan tanyakan apa saja! 😊</p>
+                        <span class="timestamp">Sekarang</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+            <div class="input-wrapper">
+                <textarea 
+                    id="userInput" 
+                    placeholder="Ketik pesan Anda..." 
+                    rows="1"
+                    maxlength="2000"
+                ></textarea>
+                <button id="sendBtn" class="send-btn">
+                    <span>➤</span>
+                </button>
+            </div>
+            <div class="input-footer">
+                <span class="char-count" id="charCount">0/2000</span>
+                <div class="model-selector">
+                    <select id="modelSelect">
+                        <option value="gemini">✨ Gemini (Aktif)</option>
+                        <option value="deepseek">🔍 DeepSeek (Belum Tersedia)</option>
+                        <option value="openai">💬 OpenAI (Belum Tersedia)</option>
+                        <option value="ollama">🖥️ Ollama (Belum Tersedia)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
